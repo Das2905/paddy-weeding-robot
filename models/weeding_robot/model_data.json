@@ -1,0 +1,826 @@
+{
+ "source": "new_rice_weeding_robot.step",
+ "joints": {
+  "yaw": {
+   "parent": "base_link",
+   "child": "turret",
+   "xyz": [
+    240.0,
+    0.0,
+    311.3
+   ],
+   "axis": [
+    0,
+    0,
+    1
+   ]
+  },
+  "shoulder": {
+   "parent": "turret",
+   "child": "upper_arm",
+   "xyz": [
+    240.0,
+    0.0,
+    364.6
+   ],
+   "axis": [
+    0,
+    1,
+    0
+   ]
+  },
+  "elbow": {
+   "parent": "upper_arm",
+   "child": "forearm",
+   "xyz": [
+    439.7,
+    0.0,
+    429.5
+   ],
+   "axis": [
+    0,
+    1,
+    0
+   ]
+  },
+  "wrist": {
+   "parent": "forearm",
+   "child": "wrist",
+   "xyz": [
+    532.4,
+    0.0,
+    144.2
+   ],
+   "axis": [
+    0,
+    1,
+    0
+   ]
+  },
+  "roll": {
+   "parent": "wrist",
+   "child": "palm",
+   "xyz": [
+    541.5,
+    0.0,
+    79.8
+   ],
+   "axis": [
+    0,
+    0,
+    1
+   ]
+  },
+  "finger_l": {
+   "parent": "palm",
+   "child": "finger_l",
+   "xyz": [
+    548.3,
+    12.0,
+    31.3
+   ],
+   "axis": [
+    1,
+    0,
+    0
+   ]
+  },
+  "finger_r": {
+   "parent": "palm",
+   "child": "finger_r",
+   "xyz": [
+    548.3,
+    -12.0,
+    31.3
+   ],
+   "axis": [
+    1,
+    0,
+    0
+   ]
+  },
+  "wheel_fl": {
+   "parent": "base_link",
+   "child": "wheel_fl",
+   "xyz": [
+    260.0,
+    254.0,
+    150.0
+   ],
+   "axis": [
+    0,
+    1,
+    0
+   ]
+  },
+  "wheel_fr": {
+   "parent": "base_link",
+   "child": "wheel_fr",
+   "xyz": [
+    260.0,
+    -254.0,
+    150.0
+   ],
+   "axis": [
+    0,
+    1,
+    0
+   ]
+  },
+  "wheel_rl": {
+   "parent": "base_link",
+   "child": "wheel_rl",
+   "xyz": [
+    -260.0,
+    254.0,
+    150.0
+   ],
+   "axis": [
+    0,
+    1,
+    0
+   ]
+  },
+  "wheel_rr": {
+   "parent": "base_link",
+   "child": "wheel_rr",
+   "xyz": [
+    -260.0,
+    -254.0,
+    150.0
+   ],
+   "axis": [
+    0,
+    1,
+    0
+   ]
+  }
+ },
+ "links": {
+  "base_link": {
+   "origin_mm": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "mass": 8.1012,
+   "com_mm": [
+    -28.18,
+    5.86,
+    285.03
+   ],
+   "inertia": [
+    [
+     0.17344616549,
+     -0.00835293111,
+     0.01110628443
+    ],
+    [
+     -0.00835293111,
+     0.30674483283,
+     -0.00762347569
+    ],
+    [
+     0.01110628443,
+     -0.00762347569,
+     0.38989890765
+    ]
+   ],
+   "meshes": [
+    {
+     "file": "base_link_chassis.stl",
+     "color": "chassis"
+    },
+    {
+     "file": "base_link_box.stl",
+     "color": "box"
+    },
+    {
+     "file": "base_link_steel.stl",
+     "color": "steel"
+    },
+    {
+     "file": "base_link_camera.stl",
+     "color": "camera"
+    },
+    {
+     "file": "base_link_lens.stl",
+     "color": "lens"
+    },
+    {
+     "file": "base_link_arm.stl",
+     "color": "arm"
+    }
+   ],
+   "parts": [
+    "AntennaRod",
+    "AntennaTip",
+    "Axle",
+    "BaseRing",
+    "CamBracket",
+    "CameraHousing",
+    "Enclosure",
+    "Fin_1",
+    "Fin_2",
+    "Fin_3",
+    "Fin_4",
+    "Fin_5",
+    "Leg",
+    "Lens",
+    "Lid",
+    "Mast",
+    "MastFlange",
+    "Platform",
+    "Rail_L",
+    "Rail_R",
+    "battery + electronics",
+    "drive gearmotor JGB37-520 x4",
+    "yaw servo MG996R"
+   ]
+  },
+  "turret": {
+   "origin_mm": [
+    240.0,
+    0.0,
+    311.3
+   ],
+   "mass": 0.5192,
+   "com_mm": [
+    -0.0,
+    -0.0,
+    27.89
+   ],
+   "inertia": [
+    [
+     0.00052088112,
+     -0.0,
+     0.0
+    ],
+    [
+     -0.0,
+     0.00049926862,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     0.00025182371
+    ]
+   ],
+   "meshes": [
+    {
+     "file": "turret_arm.stl",
+     "color": "arm"
+    },
+    {
+     "file": "turret_steel.stl",
+     "color": "steel"
+    }
+   ],
+   "parts": [
+    "ShoulderPin",
+    "Turret_Rotor",
+    "YawPin",
+    "shoulder servo DS51150"
+   ]
+  },
+  "upper_arm": {
+   "origin_mm": [
+    240.0,
+    0.0,
+    364.6
+   ],
+   "mass": 0.3276,
+   "com_mm": [
+    163.99,
+    0.0,
+    53.29
+   ],
+   "inertia": [
+    [
+     0.00019478511,
+     -1e-11,
+     -0.00043348216
+    ],
+    [
+     -1e-11,
+     0.00149973431,
+     -0.0
+    ],
+    [
+     -0.00043348216,
+     -0.0,
+     0.00138779927
+    ]
+   ],
+   "meshes": [
+    {
+     "file": "upper_arm_arm.stl",
+     "color": "arm"
+    },
+    {
+     "file": "upper_arm_steel.stl",
+     "color": "steel"
+    }
+   ],
+   "parts": [
+    "ElbowPin",
+    "Link1_UpperArm",
+    "elbow servo DS5180"
+   ]
+  },
+  "forearm": {
+   "origin_mm": [
+    439.7,
+    0.0,
+    429.5
+   ],
+   "mass": 0.2379,
+   "com_mm": [
+    65.7,
+    0.0,
+    -202.15
+   ],
+   "inertia": [
+    [
+     0.00251606577,
+     -0.0,
+     0.0008027095
+    ],
+    [
+     -0.0,
+     0.00275403798,
+     0.0
+    ],
+    [
+     0.0008027095,
+     0.0,
+     0.00030609475
+    ]
+   ],
+   "meshes": [
+    {
+     "file": "forearm_arm.stl",
+     "color": "arm"
+    },
+    {
+     "file": "forearm_steel.stl",
+     "color": "steel"
+    }
+   ],
+   "parts": [
+    "Link2_Forearm",
+    "WristPin",
+    "wrist servo MG996R"
+   ]
+  },
+  "wrist": {
+   "origin_mm": [
+    532.4,
+    0.0,
+    144.2
+   ],
+   "mass": 0.1476,
+   "com_mm": [
+    7.75,
+    0.0,
+    -54.92
+   ],
+   "inertia": [
+    [
+     7.833797e-05,
+     -0.0,
+     9.04091e-06
+    ],
+    [
+     -0.0,
+     7.462549e-05,
+     -0.0
+    ],
+    [
+     9.04091e-06,
+     -0.0,
+     1.537567e-05
+    ]
+   ],
+   "meshes": [
+    {
+     "file": "wrist_arm.stl",
+     "color": "arm"
+    },
+    {
+     "file": "wrist_steel.stl",
+     "color": "steel"
+    }
+   ],
+   "parts": [
+    "RollPin",
+    "WristRoll_Prox",
+    "roll servo MG996R"
+   ]
+  },
+  "palm": {
+   "origin_mm": [
+    541.5,
+    0.0,
+    79.8
+   ],
+   "mass": 0.0325,
+   "com_mm": [
+    4.27,
+    -0.0,
+    -30.53
+   ],
+   "inertia": [
+    [
+     1.621705e-05,
+     -0.0,
+     1.43206e-06
+    ],
+    [
+     -0.0,
+     1.301048e-05,
+     0.0
+    ],
+    [
+     1.43206e-06,
+     0.0,
+     6.22866e-06
+    ]
+   ],
+   "meshes": [
+    {
+     "file": "palm_arm.stl",
+     "color": "arm"
+    },
+    {
+     "file": "palm_steel.stl",
+     "color": "steel"
+    }
+   ],
+   "parts": [
+    "FingerPin_L",
+    "FingerPin_R",
+    "RollDistal_Palm"
+   ]
+  },
+  "finger_l": {
+   "origin_mm": [
+    548.3,
+    12.0,
+    31.3
+   ],
+   "mass": 0.0049,
+   "com_mm": [
+    3.5,
+    6.77,
+    -24.96
+   ],
+   "inertia": [
+    [
+     2.05847e-06,
+     -6.592e-08,
+     2.6006e-07
+    ],
+    [
+     -6.592e-08,
+     1.95772e-06,
+     4.6903e-07
+    ],
+    [
+     2.6006e-07,
+     4.6903e-07,
+     2.4458e-07
+    ]
+   ],
+   "meshes": [
+    {
+     "file": "finger_l_arm.stl",
+     "color": "arm"
+    }
+   ],
+   "parts": [
+    "Finger_L"
+   ]
+  },
+  "finger_r": {
+   "origin_mm": [
+    548.3,
+    -12.0,
+    31.3
+   ],
+   "mass": 0.0049,
+   "com_mm": [
+    3.5,
+    -6.77,
+    -24.96
+   ],
+   "inertia": [
+    [
+     2.05847e-06,
+     6.592e-08,
+     2.6006e-07
+    ],
+    [
+     6.592e-08,
+     1.95773e-06,
+     -4.6904e-07
+    ],
+    [
+     2.6006e-07,
+     -4.6904e-07,
+     2.4458e-07
+    ]
+   ],
+   "meshes": [
+    {
+     "file": "finger_r_arm.stl",
+     "color": "arm"
+    }
+   ],
+   "parts": [
+    "Finger_R"
+   ]
+  },
+  "wheel_fl": {
+   "origin_mm": [
+    260.0,
+    254.0,
+    150.0
+   ],
+   "mass": 1.8882,
+   "com_mm": [
+    -0.0,
+    0.0,
+    0.0
+   ],
+   "inertia": [
+    [
+     0.0110089084,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.02089947885,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     0.0110089084
+    ]
+   ],
+   "meshes": [
+    {
+     "file": "wheel_fl_tire.stl",
+     "color": "tire"
+    },
+    {
+     "file": "wheel_fl_hub.stl",
+     "color": "hub"
+    },
+    {
+     "file": "wheel_fl_lug.stl",
+     "color": "lug"
+    }
+   ],
+   "parts": [
+    "Hub",
+    "Lug_1",
+    "Lug_10",
+    "Lug_2",
+    "Lug_3",
+    "Lug_4",
+    "Lug_5",
+    "Lug_6",
+    "Lug_7",
+    "Lug_8",
+    "Lug_9",
+    "Tire"
+   ]
+  },
+  "wheel_fr": {
+   "origin_mm": [
+    260.0,
+    -254.0,
+    150.0
+   ],
+   "mass": 1.8882,
+   "com_mm": [
+    -0.0,
+    0.0,
+    0.0
+   ],
+   "inertia": [
+    [
+     0.0110089084,
+     0.0,
+     -0.0
+    ],
+    [
+     0.0,
+     0.02089947885,
+     0.0
+    ],
+    [
+     -0.0,
+     0.0,
+     0.0110089084
+    ]
+   ],
+   "meshes": [
+    {
+     "file": "wheel_fr_tire.stl",
+     "color": "tire"
+    },
+    {
+     "file": "wheel_fr_hub.stl",
+     "color": "hub"
+    },
+    {
+     "file": "wheel_fr_lug.stl",
+     "color": "lug"
+    }
+   ],
+   "parts": [
+    "Hub",
+    "Lug_1",
+    "Lug_10",
+    "Lug_2",
+    "Lug_3",
+    "Lug_4",
+    "Lug_5",
+    "Lug_6",
+    "Lug_7",
+    "Lug_8",
+    "Lug_9",
+    "Tire"
+   ]
+  },
+  "wheel_rl": {
+   "origin_mm": [
+    -260.0,
+    254.0,
+    150.0
+   ],
+   "mass": 1.8882,
+   "com_mm": [
+    0.0,
+    -0.0,
+    0.0
+   ],
+   "inertia": [
+    [
+     0.0110089084,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.02089947885,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     0.0110089084
+    ]
+   ],
+   "meshes": [
+    {
+     "file": "wheel_rl_tire.stl",
+     "color": "tire"
+    },
+    {
+     "file": "wheel_rl_hub.stl",
+     "color": "hub"
+    },
+    {
+     "file": "wheel_rl_lug.stl",
+     "color": "lug"
+    }
+   ],
+   "parts": [
+    "Hub",
+    "Lug_1",
+    "Lug_10",
+    "Lug_2",
+    "Lug_3",
+    "Lug_4",
+    "Lug_5",
+    "Lug_6",
+    "Lug_7",
+    "Lug_8",
+    "Lug_9",
+    "Tire"
+   ]
+  },
+  "wheel_rr": {
+   "origin_mm": [
+    -260.0,
+    -254.0,
+    150.0
+   ],
+   "mass": 1.8882,
+   "com_mm": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "inertia": [
+    [
+     0.0110089084,
+     -0.0,
+     0.0
+    ],
+    [
+     -0.0,
+     0.02089947885,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     0.0110089084
+    ]
+   ],
+   "meshes": [
+    {
+     "file": "wheel_rr_tire.stl",
+     "color": "tire"
+    },
+    {
+     "file": "wheel_rr_hub.stl",
+     "color": "hub"
+    },
+    {
+     "file": "wheel_rr_lug.stl",
+     "color": "lug"
+    }
+   ],
+   "parts": [
+    "Hub",
+    "Lug_1",
+    "Lug_10",
+    "Lug_2",
+    "Lug_3",
+    "Lug_4",
+    "Lug_5",
+    "Lug_6",
+    "Lug_7",
+    "Lug_8",
+    "Lug_9",
+    "Tire"
+   ]
+  }
+ },
+ "colors": {
+  "chassis": [
+   0.78,
+   0.8,
+   0.78
+  ],
+  "tire": [
+   0.1,
+   0.1,
+   0.1
+  ],
+  "lug": [
+   0.1,
+   0.1,
+   0.1
+  ],
+  "hub": [
+   0.95,
+   0.55,
+   0.1
+  ],
+  "box": [
+   0.13,
+   0.27,
+   0.45
+  ],
+  "arm": [
+   0.95,
+   0.55,
+   0.1
+  ],
+  "steel": [
+   0.7,
+   0.71,
+   0.73
+  ],
+  "camera": [
+   0.08,
+   0.08,
+   0.08
+  ],
+  "lens": [
+   0.25,
+   0.45,
+   0.7
+  ]
+ },
+ "total_mass_kg": 16.929
+}

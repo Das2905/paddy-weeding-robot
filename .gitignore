@@ -1,0 +1,16 @@
+.pixi/
+__pycache__/
+*.pyc
+.DS_Store
+.vscode/
+PLANNING.md
+build/
+out/
+app/vendor/
+dataset/
+worlds/_eval_*
+worlds/_demo_*
+worlds/_data_*
+worlds/_trac*
+app/model/
+.pytest_cache/

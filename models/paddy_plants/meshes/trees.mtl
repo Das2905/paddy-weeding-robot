@@ -1,0 +1,32 @@
+newmtl tree
+Ka 0.170 0.330 0.120
+Kd 0.170 0.330 0.120
+Ks 0.05 0.05 0.05
+Ns 10
+d 1
+illum 2
+
+newmtl tree_dark
+Ka 0.100 0.220 0.080
+Kd 0.100 0.220 0.080
+Ks 0.05 0.05 0.05
+Ns 10
+d 1
+illum 2
+
+newmtl palm
+Ka 0.250 0.420 0.130
+Kd 0.250 0.420 0.130
+Ks 0.05 0.05 0.05
+Ns 10
+d 1
+illum 2
+
+newmtl trunk
+Ka 0.350 0.280 0.200
+Kd 0.350 0.280 0.200
+Ks 0.05 0.05 0.05
+Ns 10
+d 1
+illum 2
+

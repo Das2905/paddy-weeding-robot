@@ -1,0 +1,27 @@
+# Gazebo Harmonic (gz-sim 8) + Python tools for the paddy weeding robot simulation. No ROS.
+#   pixi install            (project-local: delete .pixi/ to remove it)
+#   pixi run <command>      or   ./run.sh <command>
+[workspace]
+name = "paddy-weeding-robot"
+channels = ["conda-forge"]
+platforms = ["osx-arm64"]
+
+[dependencies]
+python = "3.12.*"
+gz-sim8 = "*"
+libgz-sim8 = "*"
+gz-transport13 = "*"
+gz-msgs10 = "*"
+sdformat14-python = "*"
+numpy = "*"
+scipy = "*"
+py-opencv = "*"
+pillow = "*"
+onnxruntime = "*"
+matplotlib = "*"
+pytest = "*"
+cmake = "*"
+ninja = "*"
+cxx-compiler = "*"
+nodejs = "*"
+ffmpeg = "*"

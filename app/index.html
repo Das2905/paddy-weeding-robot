@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
+<meta name="theme-color" content="#14281d">
+<title>Paddy Weeder</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <div class="brand">Paddy Weeder</div>
+  <div id="link" class="pill bad" title="WebSocket link to the robot">offline</div>
+</header>
+
+<section class="cam">
+  <canvas id="view" width="640" height="480"></canvas>
+  <div id="camMsg" class="overlay">waiting for camera…</div>
+  <div class="hud">
+    <span id="det">detector: loading</span>
+    <span id="fps"></span>
+  </div>
+  <div id="tapHint" class="tap-hint hidden">tap a weed to pull it</div>
+</section>
+
+<section class="status">
+  <div><label>Mode</label><b id="mode">–</b></div>
+  <div><label>State</label><b id="phase">–</b></div>
+  <div><label>Pulled</label><b id="pulled">0</b></div>
+  <div><label>Battery</label><b id="vbat">–</b></div>
+  <div><label>Speed</label><b id="speed">–</b></div>
+  <div><label>Link</label><b id="rtt">–</b></div>
+</section>
+<div id="event" class="event">–</div>
+
+<section class="modes">
+  <button id="btnManual" class="mode-btn">Manual</button>
+  <button id="btnAuto" class="mode-btn">Auto row</button>
+  <label class="len">row <input id="rowLen" type="number" value="8.2" step="0.1" min="0.5" max="50"> m</label>
+</section>
+
+<button id="btnStop" class="stop">STOP</button>
+
+<section class="controls" id="manualControls">
+  <div class="joy" id="joy"><div class="knob" id="knob"></div></div>
+  <div class="armpad">
+    <button data-arm="ready">Arm ready</button>
+    <button data-arm="carry">Arm park</button>
+    <button id="btnGrip">Grip</button>
+    <div class="jog">
+      <button data-jog="0,0,0.02">▲ up</button>
+      <button data-jog="0.02,0,0">fwd</button>
+      <button data-jog="0,0.02,0">left</button>
+      <button data-jog="0,-0.02,0">right</button>
+      <button data-jog="-0.02,0,0">back</button>
+      <button data-jog="0,0,-0.02">▼ down</button>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <span id="classes"></span>
+  <span class="muted">simulation build · results are simulated</span>
+</footer>
+
+<script src="vendor/ort.min.js"></script>
+<script src="detect.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

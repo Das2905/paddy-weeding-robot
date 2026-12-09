@@ -1,0 +1,96 @@
+newmtl rice_a
+Ka 0.160 0.420 0.120
+Kd 0.160 0.420 0.120
+Ks 0.05 0.05 0.05
+Ns 10
+d 1
+illum 2
+
+newmtl rice_b
+Ka 0.200 0.480 0.140
+Kd 0.200 0.480 0.140
+Ks 0.05 0.05 0.05
+Ns 10
+d 1
+illum 2
+
+newmtl sheath
+Ka 0.550 0.620 0.400
+Kd 0.550 0.620 0.400
+Ks 0.05 0.05 0.05
+Ns 10
+d 1
+illum 2
+
+newmtl bg_a
+Ka 0.420 0.580 0.180
+Kd 0.420 0.580 0.180
+Ks 0.05 0.05 0.05
+Ns 10
+d 1
+illum 2
+
+newmtl bg_b
+Ka 0.500 0.620 0.220
+Kd 0.500 0.620 0.220
+Ks 0.05 0.05 0.05
+Ns 10
+d 1
+illum 2
+
+newmtl bg_base
+Ka 0.550 0.250 0.220
+Kd 0.550 0.250 0.220
+Ks 0.05 0.05 0.05
+Ns 10
+d 1
+illum 2
+
+newmtl bl_a
+Ka 0.100 0.450 0.200
+Kd 0.100 0.450 0.200
+Ks 0.05 0.05 0.05
+Ns 10
+d 1
+illum 2
+
+newmtl bl_b
+Ka 0.130 0.520 0.250
+Kd 0.130 0.520 0.250
+Ks 0.05 0.05 0.05
+Ns 10
+d 1
+illum 2
+
+newmtl bl_stem
+Ka 0.450 0.550 0.300
+Kd 0.450 0.550 0.300
+Ks 0.05 0.05 0.05
+Ns 10
+d 1
+illum 2
+
+newmtl sd_leaf
+Ka 0.300 0.500 0.150
+Kd 0.300 0.500 0.150
+Ks 0.05 0.05 0.05
+Ns 10
+d 1
+illum 2
+
+newmtl sd_stem
+Ka 0.380 0.550 0.200
+Kd 0.380 0.550 0.200
+Ks 0.05 0.05 0.05
+Ns 10
+d 1
+illum 2
+
+newmtl sd_head
+Ka 0.450 0.300 0.120
+Kd 0.450 0.300 0.120
+Ks 0.05 0.05 0.05
+Ns 10
+d 1
+illum 2
+
