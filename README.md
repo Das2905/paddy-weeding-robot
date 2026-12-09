@@ -11,12 +11,19 @@ runs a weed detector on the robot's camera.
 green basket on the deck. Right: the robot camera feed with the phone's detections, the weed map counts, empty
 grasps and the last pull load. Neither field was used to train the detector.
 
+Full videos: [release v1.0](https://github.com/Das2905/paddy-weeding-robot/releases/tag/v1.0) (download), or
+[`docs/video/`](docs/video). The previews below are 12 s cuts.
+
+![small test plot, 12 s preview](docs/media/weeding_small_field_sim.gif)
+
 - [Small test plot](docs/video/weeding_small_field_sim.mp4) (62 s): a 4 m x 1.5 m plot with 6 rice rows, standing in
   for the team's small test field (its real size is not recorded here). Over a 3 m row it pulled all 10 weeds between
   the wheels and hit no rice. Its 2 empty grasps were caught by the pull-load check.
 - [Full field](docs/video/weeding_row_sim.mp4) (65 s): an 8 m x 2.5 m field with 10 rows. Over a 3 m row it pulled 10
   of the 11 weeds between the wheels and hit no rice. The one left is a barnyard grass weed the detector never
   confirmed. Its 3 empty grasps were caught by the pull-load check.
+
+![full field, 12 s preview](docs/media/weeding_row_sim.gif)
 
 Each video is the best of 3 recordings of the same row with the same settings. The runs differ slightly because
 the phone's detections arrive in real time. All takes:
