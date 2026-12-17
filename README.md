@@ -2,7 +2,7 @@
 
 **In Gazebo, the robot pulled 40 of 42 reachable weeds without hitting a rice plant.** The controller flagged all five empty grasps by checking pull load. In a separate test, the robot stopped 1.1 seconds after losing Wi-Fi.
 
-I led the four-person team that built and field-tested the original robot in 2021. I designed the four-link arm and lugged-wheel chassis in SolidWorks. For the 2026 rebuild, I reused the team’s CAD and rewrote the ESP32 control software in C++17.
+From November 2020 to April 2021 I led the four-person team that built the original robot. Our 2021 field test recorded 87% weed detection. I designed the four-link arm and lugged-wheel chassis in SolidWorks. For the 2026 rebuild, I reused the team’s CAD and rewrote the ESP32 control software in C++17.
 
 The phone app detects weeds in the camera feed. The controller drives along the row and uses inverse kinematics to position the arm. The new firmware runs in the simulation loop and has only been compile-checked for the ESP32.
 
