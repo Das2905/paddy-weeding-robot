@@ -1,9 +1,12 @@
-# Wi-Fi weeding robot for paddy fields (simulation build)
+# Paddy weeding robot · A four-link arm on a Wi-Fi rover
 
-A rebuild, in simulation, of a student team's paddy-field weeding robot. The team's SolidWorks CAD (four-link
-weeding arm on a lugged-wheel chassis) drives a Gazebo paddy with mud, water, rice rows and weeds. ESP32 firmware
-with PID control of the drive and the arm runs in the loop. A phone web app controls the robot over Wi-Fi and
-runs a weed detector on the robot's camera.
+**In Gazebo, the robot pulled 40 of 42 reachable weeds without hitting a rice plant.** The controller flagged all five empty grasps by checking pull load. In a separate test, the robot stopped 1.1 seconds after losing Wi-Fi.
+
+I led the four-person team that built and field-tested the original robot in 2021. I designed the four-link arm and lugged-wheel chassis in SolidWorks. For the 2026 rebuild, I reused the team’s CAD and rewrote the ESP32 control software in C++17.
+
+The phone app detects weeds in the camera feed. The controller drives along the row and uses inverse kinematics to position the arm. The new firmware runs in the simulation loop and has only been compile-checked for the ESP32.
+
+[Background](#background) · [Results](#results) · [Running it](#running-it) · [Case study](https://das2905.github.io/projects/paddy-weeding-robot.html) · [All projects](https://github.com/Das2905)
 
 ![robot in the simulated paddy](docs/img/robot_in_paddy.jpg)
 
